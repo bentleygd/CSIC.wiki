@@ -13,4 +13,4 @@ FSB: - The Falcon Sandbox API key.  NOTE: The space after the colon is required.
 
 VT_API: - The VirusTotal API key.  NOTE: The space after the colon is required.
 
-Documentation for the osintchck.py classes and functions can be found here.
+Documentation for the osintchck.py classes and functions can be found [here](https://github.com/bentleygd/CSIC/wiki/osintchck.py-Functions-and-Classes).
